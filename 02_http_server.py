@@ -52,10 +52,9 @@ class HTTPS(BaseHTTPRequestHandler):
 
 def run_server(port=8000):
     server_address = ("", port)
-    httpd = HTTPServer(server_address, HTTPS)
     print(f"Runing server on port: {port}")
     
-    httpd.serve_forever()
+    HTTPServer(server_address, HTTPS).serve_forever()
 
 
 if __name__=="__main__":
