@@ -58,3 +58,6 @@ class FibHandler(BaseHTTPRequestHandler):
             self.send_header("Content-Type", "text/plain; charset=utf-8")
             self.end_headers()
             self.wfile.write("404 - Not found the page.".encode("utf-8"))
+
+if __name__=="__main__":
+    HTTPServer(("", 8000), FibHandler).serve_forever()
