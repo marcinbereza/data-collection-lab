@@ -11,7 +11,7 @@ def fib(n):
 def fib_branch(n):
     if n<=1:
         return f"Fib({n}) = {fib(n)}"
-    return f"Fib({n}) = <a href='/fib?n={n+1}'>{fib(n-1)}</a> + <a href='/fib?n={n-2}'>{fib(n-2)}</a>"
+    return f"Fib({n}) = <a href='/fib?n={n-1}'>{fib(n-1)}</a> + <a href='/fib?n={n-2}'>{fib(n-2)}</a>"
 
 
 class FibHandler(BaseHTTPRequestHandler):
@@ -48,10 +48,8 @@ class FibHandler(BaseHTTPRequestHandler):
             with open("03_fib_branch.html", "r", encoding="utf-8") as f:
                 html_template = f.read()
 
-            replace_val = {n, a}
-            for val in replace_val:
-                html_template = html_template.replace(f"{{val}}", val)
-            self.wfile.write(html_template.encode("utf-8"))
+            html_output = html_template.replace("{n}", str(n)).replace("{a}", str(a))
+            self.wfile.write(html_output.encode("utf-8"))
 
         else:
             self.send_response(404)
