@@ -1,0 +1,1001 @@
+position,title,release_date,duration,age,metascore,score
+1,Odyseja,2026,2h 52m,R,88,8.3
+2,Spider-Man: Całkiem nowy dzień,2026,2h 25m,PG-13,66,7.8
+3,Kevin sam w domu,1990,1h 43m,12,63,7.8
+4,Dziki Koń Dziewięć,2026,1h 56m,R,77,8.1
+5,Diuna,2021,2h 35m,12,74,8.0
+6,Obsesja,2025,1h 49m,R,77,7.8
+7,Projekt Hail Mary,2026,2h 36m,12,77,8.2
+8,Duma i uprzedzenie,2005,2h 9m,12,82,7.8
+9,Ramajana: Narodziny legendy,2026,3h 28m,PG-13,58,8.1
+10,Diuna: Część druga,2024,2h 46m,PG-13,79,8.4
+11,Kroniki lasu. Wildwood,"Releases Jan 1, 2027",2h 10m,PG-13,87,8.5
+12,Szklana pułapka,1988,2h 12m,12,72,8.2
+13,Opowieść wigilijna Muppetów,1992,1h 25m,0,64,7.8
+14,Skazani na Shawshank,1994,2h 22m,16,82,9.3
+15,Blade Runner 2049,2017,2h 44m,12,81,8.0
+16,Władca Pierścieni: Drużyna Pierścienia,2001,2h 58m,12,92,8.9
+17,Interstellar,2014,2h 49m,12,74,8.7
+18,Prestiż,2006,2h 10m,12,66,8.5
+19,Mroczny Rycerz,2008,2h 32m,12,85,9.1
+20,Godzilla Minus Zero,2026,2h 15m,R,74,7.8
+21,Avengers: Koniec gry,2019,3h 6m,12,78,8.4
+22,To wspaniałe życie,1946,2h 10m,12,89,8.6
+23,Harry Potter i Kamień Filozoficzny,2001,2h 32m,7,65,7.7
+24,Incepcja,2010,2h 28m,12,74,8.8
+25,Klaus,2019,1h 36m,7,65,8.2
+26,Łowca androidów,1982,1h 57m,12,84,8.1
+27,Przesilenie zimowe,2023,2h 13m,R,82,7.9
+28,Ojciec chrzestny,1972,2h 55m,15,100,9.2
+29,Rocky,1976,2h,12,73,8.1
+30,Gorączka,1995,2h 50m,12,76,8.3
+31,Infiltracja,2006,2h 31m,18,85,8.5
+32,Dźwięki muzyki,1965,2h 54m,0,63,8.1
+33,Prezent pod choinkę,1983,1h 33m,12,77,7.9
+34,Labirynt,2013,2h 33m,16,70,8.2
+35,Siedem,1995,2h 7m,R,65,8.6
+36,Oppenheimer,2023,3h,12,90,8.2
+37,Pulp Fiction,1994,2h 34m,15,95,8.8
+38,Spider-Man: Bez drogi do domu,2021,2h 28m,12,71,8.1
+39,Batman,2022,2h 56m,16,72,7.8
+40,Podziemny krąg,1999,2h 19m,18,67,8.8
+41,Avengers: Wojna bez granic,2018,2h 29m,16,68,8.4
+42,I Swear,2025,2h,R,70,8.3
+43,Casino Royale,2006,2h 24m,12,80,8.0
+44,Władca Pierścieni: Powrót króla,2003,3h 21m,12,94,9.0
+45,Avengers,2012,2h 23m,12,69,8.0
+46,Dżentelmeni,2019,1h 53m,16,51,7.8
+47,12 gniewnych ludzi,1957,1h 36m,12,97,9.0
+48,Parasite,2019,2h 12m,16,97,8.5
+49,Whiplash,2014,1h 46m,12,89,8.5
+50,Matrix,1999,2h 16m,16,73,8.7
+51,Wyspa tajemnic,2010,2h 18m,16,63,8.2
+52,Batman - Początek,2005,2h 20m,12,70,8.2
+53,Milczenie owiec,1991,1h 58m,15,86,8.6
+54,Bękarty wojny,2009,2h 33m,18,69,8.4
+55,"Człowiek, który chciał być królem",1975,2h 9m,PG,91,7.7
+56,Chłopcy z ferajny,1990,2h 25m,16,92,8.7
+57,Wilk z Wall Street,2013,3h,18,75,8.2
+58,Lista Schindlera,1993,3h 16m,16,95,9.0
+59,Strażnicy Galaktyki,2014,2h 1m,12,76,8.0
+60,To nie jest kraj dla starych ludzi,2007,2h 2m,18,92,8.2
+61,Strażnicy Galaktyki vol. 3,2023,2h 30m,13,64,7.9
+62,Forrest Gump,1994,2h 22m,15,82,8.8
+63,Podejrzani,1995,1h 46m,18,76,8.5
+64,Mroczny Rycerz powstaje,2012,2h 44m,16,78,8.4
+65,Hamnet,2025,2h 5m,PG-13,84,7.8
+66,Pogorzelisko,2010,2h 11m,16,80,8.3
+67,Buntownik z wyboru,1997,2h 6m,12,71,8.4
+68,Zaginiona dziewczyna,2014,2h 29m,16,79,8.1
+69,Memento,2000,1h 53m,16,83,8.4
+70,Szeregowiec Ryan,1998,2h 49m,16,91,8.6
+71,Tytani,2000,1h 53m,12,48,7.8
+72,Django,2012,2h 45m,R,81,8.5
+73,Gladiator,2000,2h 35m,12,67,8.5
+74,Miasto Boga,2002,2h 10m,16,79,8.6
+75,Władca Pierścieni: Dwie wieże,2002,2h 59m,12,87,8.8
+76,Cud na 34. ulicy,1947,1h 36m,12,88,7.9
+77,Harry Potter i Czara Ognia,2005,2h 37m,12,81,7.7
+78,Nowy początek,2016,1h 56m,12,81,7.9
+79,Miasteczko Halloween,1993,1h 16m,7,82,7.9
+80,Szósty zmysł,1999,1h 47m,12,64,8.2
+81,Oldboy,2003,2h,15,78,8.3
+82,Titanic,1997,3h 14m,12,75,8.0
+83,Spider-Man: Poprzez multiwersum,2023,2h 20m,16,86,8.5
+84,Pamiętnik,2004,2h 3m,12,53,7.8
+85,Hobbit: Niezwykła podróż,2012,2h 49m,12,58,7.8
+86,Powrót do przyszłości,1985,1h 56m,13,88,8.5
+87,Ludzkie dzieci,2006,1h 49m,16,84,7.9
+88,Sklep za rogiem,1940,1h 39m,Approved,96,8.0
+89,Hannah i jej siostry,1986,1h 47m,PG-13,90,7.8
+90,Kingsman: Tajne służby,2014,2h 9m,12,60,7.7
+91,Zielona mila,1999,3h 9m,18,61,8.6
+92,Skyfall,2012,2h 23m,12,81,7.8
+93,"Dobry, zły i brzydki",1966,2h 41m,16,90,8.8
+94,The Social Network,2010,2h,16,95,7.8
+95,Spider-Man Uniwersum,2018,1h 57m,12,87,8.4
+96,Polowanie,2012,1h 55m,16,77,8.3
+97,Trainspotting,1996,1h 33m,16,83,8.1
+98,"Trzy billboardy za Ebbing, Missouri",2017,1h 55m,0,88,8.1
+99,Top Gun: Maverick,2022,2h 10m,12,78,8.2
+100,Sicario,2015,2h 1m,16,82,7.7
+101,Zodiak,2007,2h 37m,16,79,7.7
+102,Terminator 2: Ostateczna rozgrywka,1991,2h 17m,15,75,8.6
+103,Przekręt,2000,1h 44m,16,55,8.2
+104,Leon zawodowiec,1994,1h 50m,16,64,8.5
+105,Dunkierka,2017,1h 46m,16,94,7.8
+106,Piraci z Karaibów: Klątwa Czarnej Perły,2003,2h 23m,12,63,8.1
+107,Requiem dla snu,2000,1h 42m,18,71,8.3
+108,Małe kobietki,2019,2h 15m,12,91,7.7
+109,Zakochany bez pamięci,2004,1h 48m,16,89,8.3
+110,Człowiek z blizną,1983,2h 50m,18,65,8.3
+111,Iron Man,2008,2h 5m,12,79,7.9
+112,Grand Budapest Hotel,2014,1h 39m,NC,88,8.1
+113,Czas na miłość,2013,2h 3m,7,55,7.8
+114,Godzilla Minus One,2023,2h 4m,13,81,7.6
+115,Stowarzyszenie Umarłych Poetów,1989,2h 8m,0,79,8.1
+116,Czas Apokalipsy,1979,2h 27m,16,94,8.4
+117,Na noże,2019,2h 10m,15,82,7.9
+118,Rozważna i romantyczna,1995,2h 16m,12,84,7.7
+119,Lot nad kukułczym gniazdem,1975,2h 13m,16,84,8.6
+120,Harry Potter i więzień Azkabanu,2004,2h 22m,12,82,8.0
+121,Lśnienie,1980,2h 26m,R,68,8.4
+122,Narzeczona dla księcia,1987,1h 38m,7,78,8.0
+123,Wściekłe psy,1992,1h 39m,18,81,8.2
+124,Big Lebowski,1998,1h 57m,15,71,8.1
+125,Detektyw,1972,2h 18m,PG,,7.9
+126,1917,2019,1h 59m,15,78,8.2
+127,"X-Men: Przeszłość, która nadejdzie",2014,2h 12m,12,75,7.9
+128,Wszystko wszędzie naraz,2022,2h 19m,16,81,7.7
+129,Ojciec chrzestny II,1974,3h 22m,15,90,9.0
+130,Harry Potter i Insygnia Śmierci: Część II,2011,2h 10m,12,85,8.1
+131,Jurassic Park,1993,2h 7m,13,68,8.2
+132,"Złap mnie, jeśli potrafisz",2002,2h 21m,12,75,8.1
+133,Pianista,2002,2h 30m,12,85,8.5
+134,Życie jest piękne,1997,1h 56m,12,58,8.6
+135,Służąca,2016,2h 25m,16,85,8.1
+136,Green Book,2018,2h 10m,12,69,8.2
+137,X-Men: Pierwsza klasa,2011,2h 11m,12,65,7.7
+138,Gwiezdne wojny,1977,2h 1m,12,90,8.6
+139,Czarnoksiężnik z Oz,1939,1h 42m,12,92,8.1
+140,"Najpierw strzelaj, potem zwiedzaj",2008,1h 47m,16,67,7.9
+141,Fargo,1996,1h 38m,16,88,8.1
+142,Przełęcz ocalonych,2016,2h 19m,12,71,8.1
+143,Poszukiwacze zaginionej Arki,1981,1h 55m,12,86,8.4
+144,Wind River. Na przeklętej ziemi,2017,1h 47m,16,73,7.7
+145,Duchy Inisherin,2022,1h 54m,15,87,7.6
+146,Elektroniczny morderca,1984,1h 47m,15,84,8.1
+147,Full Metal Jacket,1987,1h 56m,16,78,8.2
+148,Aż poleje się krew,2007,2h 38m,18,93,8.2
+149,Edward Nożycoręki,1990,1h 45m,7,74,7.8
+150,Kac Vegas,2009,1h 40m,16,73,7.7
+151,Scrooge,1951,1h 26m,Approved,,8.1
+152,Deadpool,2016,1h 48m,16,65,8.0
+153,Więzień nienawiści,1998,1h 59m,16,62,8.5
+154,Braveheart - Waleczne Serce,1995,2h 58m,12,68,8.3
+155,Mulholland Drive,2001,2h 27m,16,87,7.9
+156,Wolny strzelec,2014,1h 57m,16,76,7.8
+157,Spirited Away: W krainie bogów,2001,2h 4m,12,96,8.6
+158,Poprzednie życie,2023,1h 45m,PG-13,94,7.8
+159,Obcy - 8. pasażer ''Nostromo'',1979,1h 57m,16,89,8.4
+160,Drive,2011,1h 40m,18,79,7.8
+161,Ocean's Eleven: Ryzykowna gra,2001,1h 56m,12,74,7.7
+162,Biedne istoty,2023,2h 21m,18,88,7.7
+163,Taksówkarz,1976,1h 54m,16,94,8.2
+164,Liga Sprawiedliwości Zacka Snydera,2021,4h 2m,18,54,7.9
+165,Mad Max: Na drodze gniewu,2015,2h,16,91,8.1
+166,La La Land,2016,2h 8m,12,94,8.0
+167,Donnie Darko,2001,1h 53m,16,88,8.0
+168,Nietykalni,2011,1h 52m,12,57,8.5
+169,Truman Show,1998,1h 43m,12,90,8.2
+170,Logan: Wolverine,2017,2h 17m,15,77,8.1
+171,Mechaniczna pomarańcza,1971,2h 16m,16,77,8.2
+172,Raport mniejszości,2002,2h 25m,16,80,7.6
+173,Zjawa,2015,2h 36m,15,76,8.0
+174,Spotlight,2015,2h 9m,NC,93,8.1
+175,Rzeka tajemnic,2003,2h 18m,16,84,7.9
+176,American Beauty,1999,2h 2m,15,84,8.3
+177,Bez przebaczenia,1992,2h 10m,16,85,8.2
+178,The Goonies,1985,1h 54m,12,62,7.7
+179,Kasyno,1995,2h 58m,15,73,8.2
+180,Big Short,2015,2h 10m,16,81,7.8
+181,Kill Bill,2003,1h 51m,16,69,8.2
+182,Dhurandhar,2025,3h 34m,R,,8.2
+183,2001: Odyseja kosmiczna,1968,2h 29m,b.o.,84,8.3
+184,Harry Potter i Insygnia Śmierci: Część I,2010,2h 26m,12,65,7.7
+185,Coś,1982,1h 49m,18,57,8.2
+186,Joker,2019,2h 2m,16,59,8.3
+187,Na skraju jutra,2014,1h 53m,12,71,7.9
+188,Uciekaj!,2017,1h 44m,15,85,7.8
+189,Wartość sentymentalna,2025,2h 15m,R,86,7.7
+190,Idź i patrz,1985,2h 22m,16,,8.3
+191,Kill Bill: The Whole Bloody Affair,2004,4h 13m,16,95,8.7
+192,Magnolia,1999,3h 8m,16,78,8.0
+193,Zagadka zbrodni,2003,2h 11m,12,82,8.1
+194,Dziki robot,2024,1h 42m,PG,85,8.1
+195,Nienawistna ósemka,2015,2h 48m,16,68,7.8
+196,Życie na podsłuchu,2006,2h 17m,16,89,8.4
+197,Lęk pierwotny,1996,2h 9m,18,47,7.7
+198,Dziewczyna z tatuażem,2011,2h 38m,16,71,7.8
+199,Hobbit: Pustkowie Smauga,2013,2h 41m,16,66,7.8
+200,Diabły,1971,1h 51m,NC-17,69,7.8
+201,Marsjanin,2015,2h 24m,12,80,8.0
+202,Dzień próby,2001,2h 2m,18,71,7.8
+203,Twoje imię,2016,1h 46m,,81,8.4
+204,V jak vendetta,2005,2h 12m,16,62,8.1
+205,Kapitan Ameryka: Wojna bohaterów,2016,2h 27m,12,75,7.8
+206,Chinatown,1974,2h 10m,16,92,8.1
+207,Dawno temu w Ameryce,1984,3h 49m,18,75,8.3
+208,Tombstone,1993,2h 10m,16,50,7.8
+209,Amelia,2001,2h 2m,12,70,8.2
+210,Klub winowajców,1985,1h 37m,16,66,7.8
+211,Piękny umysł,2001,2h 15m,12,72,8.2
+212,Irlandczyk,2019,3h 29m,16,94,7.8
+213,Thor: Ragnarok,2017,2h 10m,12,74,7.9
+214,Amadeusz,1984,3h,16,87,8.4
+215,12 małp,1995,2h 9m,16,75,8.0
+216,Tożsamość Bourne'a,2002,1h 59m,0,68,7.8
+217,Ona,2013,2h 6m,16,91,7.9
+218,Grobowiec świetlików,1988,1h 28m,16,94,8.5
+219,Tajemnice Los Angeles,1997,2h 18m,16,91,8.2
+220,Dzień Świstaka,1993,1h 41m,b.o.,72,8.0
+221,Poradnik pozytywnego myślenia,2012,2h 2m,16,81,7.7
+222,Gwiezdne wojny: Część V - Imperium kontratakuje,1980,2h 4m,12,82,8.7
+223,Labirynt fauna,2006,1h 58m,16,98,8.2
+224,Piąty element,1997,2h 6m,12,52,7.6
+225,Avatar,2009,2h 42m,12,83,7.9
+226,Porachunki,1998,1h 47m,12,67,8.1
+227,Kapitan Ameryka: Zimowy Żołnierz,2014,2h 16m,12,70,7.7
+228,Prawdziwy romans,1993,1h 59m,16,59,7.9
+229,Król lew,1994,1h 28m,b.o.,88,8.5
+230,Barry Lyndon,1975,3h 5m,7,89,8.1
+231,Charlie,2012,1h 43m,12,67,7.9
+232,Le Mans '66,2019,2h 32m,12,81,8.1
+233,Stań przy mnie,1986,1h 29m,12,76,8.1
+234,Jak wytresować smoka,2025,2h 5m,PG,61,7.7
+235,Obcy 2 - decydujące starcie,1986,2h 17m,12,84,8.4
+236,Pokuta,2007,2h 3m,12,85,7.8
+237,Manchester by the Sea,2016,2h 17m,NC,96,7.8
+238,Gra,1997,2h 9m,16,63,7.7
+239,Przed wschodem słońca,1995,1h 41m,NC,79,8.1
+240,Ratatuj,2007,1h 51m,7,96,8.1
+241,Psychoza,1960,1h 49m,16,97,8.5
+242,Hot Fuzz. Ostre psy,2007,2h 1m,15,81,7.8
+243,Magia uczuć,2006,1h 57m,16,64,7.8
+244,Ludzie honoru,1992,2h 18m,16,62,7.8
+245,Łotr 1. Gwiezdne wojny - historie,2016,2h 13m,7,65,7.8
+246,Casablanca,1942,1h 42m,12,100,8.5
+247,Niewidzialny gość,2016,1h 46m,13,,8.0
+248,Watchmen. Strażnicy,2009,2h 42m,18,56,7.6
+249,Czarny łabędź,2010,1h 48m,16,79,8.0
+250,Egzorcysta,1973,2h 2m,16,83,8.1
+251,Toy Story,1995,1h 21m,7,96,8.3
+252,Ojciec,2020,1h 37m,12,88,8.2
+253,Coco,2017,1h 45m,0,81,8.4
+254,Operacja Argo,2012,2h,12,86,7.7
+255,Perfect Days,2023,2h 4m,PG,80,7.9
+256,Willy Wonka i fabryka czekolady,1971,1h 40m,0,67,7.8
+257,Boogie Nights,1997,2h 35m,R,87,7.9
+258,Hamilton,2020,2h 40m,12,88,8.3
+259,Shrek,2001,1h 30m,12,84,7.9
+260,Ostatni samuraj,2003,2h 34m,16,55,7.8
+261,Na Zachodzie bez zmian,2022,2h 28m,16,76,7.8
+262,Najgorszy człowiek na świecie,2021,2h 8m,12,91,7.7
+263,Iniemamocni,2004,1h 55m,0,90,8.0
+264,Czy leci z nami pilot?,1980,1h 28m,12,78,7.7
+265,"Tamte dni, tamte noce",2017,2h 12m,12,94,7.8
+266,Łowca jeleni,1978,3h 3m,16,90,8.1
+267,Siedmiu samurajów,1954,3h 27m,Not Rated,98,8.6
+268,WALL·E,2008,1h 38m,0,95,8.4
+269,Lawrence z Arabii,1962,3h 47m,16,100,8.3
+270,Szczęki,1975,2h 4m,16,87,8.1
+271,Ex machina,2014,1h 48m,16,78,7.7
+272,Indiana Jones i ostatnia krucjata,1989,2h 7m,12,65,8.2
+273,Wojownik,2011,2h 20m,16,71,8.1
+274,Krwawy diament,2006,2h 23m,16,64,8.0
+275,500 dni miłości,2009,1h 35m,12,76,7.6
+276,Stalowy gigant,1999,1h 26m,0,85,8.1
+277,Zniewolony,2013,2h 14m,16,96,8.1
+278,Pluton,1986,2h,16,92,8.0
+279,Predator,1987,1h 47m,16,47,7.8
+280,E.T.,1982,1h 55m,7,92,7.9
+281,Amerykański gangster,2007,2h 37m,18,76,7.8
+282,CODA,2021,1h 51m,12,72,8.0
+283,Upadek,2004,2h 36m,16,82,8.2
+284,Helikopter w ogniu,2001,2h 24m,16,74,7.7
+285,Gra tajemnic,2014,1h 54m,13,71,8.0
+286,Sekret jej oczu,2009,2h 9m,15,80,8.2
+287,Inni,2001,1h 41m,16,74,7.6
+288,Mój kuzyn Vinny,1992,1h 59m,16,68,7.6
+289,Pewnego razu na Dzikim Zachodzie,1968,2h 46m,12,82,8.5
+290,"Paryż, Teksas",1984,2h 25m,16,81,8.0
+291,Wyścig,2013,2h 3m,16,74,8.1
+292,Służące,2011,2h 26m,12,62,8.1
+293,W głowie się nie mieści,2015,1h 35m,b.o.,94,8.1
+294,Cinema Paradiso,1988,2h 54m,12,80,8.5
+295,Gwiezdne wojny: Przebudzenie Mocy,2015,2h 18m,12,80,7.7
+296,Uprowadzona,2008,1h 30m,16,51,7.7
+297,Hrabia Monte Christo,2002,2h 11m,12,61,7.7
+298,Sieć,1976,2h 1m,16,83,8.0
+299,Skrzypek na dachu,1971,3h 1m,16,67,8.0
+300,"Dr Strangelove, czyli jak przestałem się martwić i pokochałem bombę",1964,1h 35m,0,97,8.3
+301,Gdzie jest Nemo?,2003,1h 40m,0,90,8.2
+302,Star Trek,2009,2h 7m,12,82,7.9
+303,Apocalypto,2006,2h 19m,16,68,7.9
+304,I twoją matkę też,2001,1h 46m,18,89,7.7
+305,Rambo: Pierwsza krew,1982,1h 33m,15,61,7.7
+306,Odlot,2009,1h 36m,0,88,8.3
+307,U progu sławy,2000,2h 2m,16,90,7.9
+308,Blue Velvet,1986,2h,16,75,7.7
+309,Życie biurowe,1999,1h 29m,16,68,7.6
+310,Wolny dzień Ferrisa Buellera,1986,1h 43m,12,61,7.8
+311,Grawitacja,2013,1h 31m,12,96,7.6
+312,Misery,1990,1h 47m,16,75,7.8
+313,Człowiek w ogniu,2004,2h 26m,16,47,7.7
+314,Ruchomy zamek Hauru,2004,1h 59m,7,82,8.2
+315,Dzikie historie,2014,2h 2m,16,77,8.1
+316,Mary Poppins,1964,2h 19m,7,88,7.8
+317,Koralina i tajemnicze drzwi,2009,1h 40m,12,80,7.8
+318,Co robimy w ukryciu,2014,1h 26m,12,76,7.6
+319,Garsoniera,1960,2h 5m,b.o.,94,8.3
+320,Jak wytresować smoka,2010,1h 38m,6,75,8.1
+321,Zawrót głowy,1958,2h 8m,16,100,8.2
+322,Fantastyczny pan Lis,2009,1h 27m,0,83,7.9
+323,Togo,2019,1h 53m,PG,69,7.9
+324,Kiedy Harry poznał Sally,1989,1h 35m,16,76,7.7
+325,Kafarnaum,2018,2h 6m,12,75,8.4
+326,Przeminęło z wiatrem,1939,3h 58m,12,97,8.2
+327,Trzej idioci,2009,2h 50m,12,67,8.4
+328,Za wszelką cenę,2004,2h 12m,12,86,8.1
+329,Tajemnica Brokeback Mountain,2005,2h 14m,18,87,7.7
+330,Prawo Bronxu,1993,2h 1m,16,80,7.8
+331,12th Fail,2023,2h 27m,,,8.6
+332,Wysyp żywych trupów,2004,1h 39m,16,76,7.8
+333,Mała miss,2006,1h 41m,12,80,7.8
+334,Demon Slayer: Kimetsu no Yaiba - Infinity Castle,2025,2h 35m,R,67,8.3
+335,JFK,1991,3h 9m,15,72,8.0
+336,Ciekawy przypadek Benjamina Buttona,2008,2h 46m,12,70,7.8
+337,Ukryte działania,2016,2h 7m,7,74,7.8
+338,Kot w butach: Ostatnie życzenie,2022,1h 42m,6,73,7.9
+339,Wszystko za życie,2007,2h 28m,16,73,8.0
+340,Harakiri,1962,2h 13m,Not Rated,85,8.6
+341,Jojo Rabbit,2019,1h 48m,12,58,7.9
+342,Potwory i spółka,2001,1h 32m,0,79,8.1
+343,Pogromcy duchów,1984,1h 45m,12,71,7.8
+344,Drishyam: pozory mylą,2015,2h 43m,12,,8.2
+345,Sin City: Miasto grzechu,2005,2h 4m,18,74,8.0
+346,Co gryzie Gilberta Grape?,1993,1h 58m,16,73,7.7
+347,Człowiek z Ziemi,2007,1h 27m,12,,7.8
+348,Slumdog. Milioner z ulicy,2008,2h,12,84,8.0
+349,Flow,2024,1h 25m,PG,87,7.8
+350,Obywatel Kane,1941,1h 59m,12,100,8.2
+351,Gran Torino,2008,1h 56m,16,73,8.1
+352,Shingeki no Kyojin: The Last Attack,2024,2h 24m,,,8.9
+353,Monty Python i Święty Graal,1975,1h 31m,16,91,8.1
+354,Ostatni Mohikanin,1992,1h 52m,16,76,7.6
+355,Wyjęty spod prawa Josey Wales,1976,2h 15m,12,69,7.8
+356,Nietykalni,1987,1h 59m,18,79,7.8
+357,Duża ryba,2003,2h 5m,12,58,7.9
+358,Okno na podwórze,1954,1h 52m,12,100,8.4
+359,Portret kobiety w ogniu,2019,2h 2m,16,95,8.0
+360,Moon,2009,1h 37m,16,67,7.8
+361,"Bracie, gdzie jesteś?",2000,1h 47m,12,69,7.7
+362,Zwierzogród,2016,1h 48m,7,78,8.0
+363,Mechanik,2004,1h 41m,16,61,7.6
+364,Cast Away - poza światem,2000,2h 23m,12,74,7.8
+365,M - morderca,1931,1h 57m,16,,8.3
+366,Krucjata Bourne'a,2004,1h 48m,12,73,7.7
+367,Gwiezdne wojny: Część VI - Powrót Jedi,1983,2h 11m,12,58,8.3
+368,Chainsaw Man - The Movie: Reze Arc,2025,1h 40m,R,71,8.3
+369,Rain Man,1988,2h 13m,16,65,8.0
+370,Ścigany,1993,2h 10m,13,87,7.8
+371,Między słowami,2003,1h 42m,13,91,7.7
+372,Księżniczka Mononoke,1997,2h 13m,13,78,8.3
+373,Gwiezdne wojny: Część III - Zemsta Sithów,2005,2h 20m,12,68,7.7
+374,Cudowny chłopak,2017,1h 53m,12,66,7.9
+375,Gattaca - szok przyszłości,1997,1h 46m,16,64,7.7
+376,Co w duszy gra,2020,1h 40m,7,83,8.0
+377,Birdman,2014,1h 59m,12,87,7.7
+378,Goldfinger,1964,1h 50m,7,87,7.7
+379,Spragnieni miłości,2000,1h 34m,16,87,8.0
+380,Tańczący z wilkami,1990,3h 1m,12,72,8.0
+381,W pogoni za szczęściem,2006,1h 57m,PG-13,64,8.0
+382,Donnie Brasco,1997,2h 7m,16,77,7.7
+383,Moneyball,2011,2h 13m,12,87,7.6
+384,Witaj w klubie,2013,1h 57m,16,77,7.9
+385,Absolwent,1967,1h 46m,15,83,8.0
+386,Kill Bill 2,2004,2h 17m,15,83,8.0
+387,Serpico,1973,2h 10m,R,83,7.7
+388,Śnieżne bractwo,2023,2h 24m,R,72,7.8
+389,Mission: Impossible - Fallout,2018,2h 27m,16,87,7.7
+390,Nienawiść,1995,1h 38m,15,,8.1
+391,Toy Story 3,2010,1h 43m,0,92,8.3
+392,Pokój,2015,1h 58m,16,86,8.1
+393,Być jak John Malkovich,1999,1h 53m,12,90,7.7
+394,Ultimatum Bourne'a,2007,1h 55m,12,85,8.0
+395,Ścieżki chwały,1957,1h 28m,b.o.,90,8.4
+396,Maharaja,2024,2h 21m,,,8.3
+397,Brudny Harry,1971,1h 42m,16,87,7.7
+398,Filadelfia,1993,2h 5m,12,66,7.7
+399,Kung Fu Panda,2008,1h 32m,7,74,7.6
+400,Pâfekuto burû,1997,1h 22m,18,67,8.0
+401,Bohemian Rhapsody,2018,2h 14m,12,49,7.9
+402,Stalker,1979,2h 42m,12,85,8.0
+403,Miasto gniewu,2004,1h 52m,16,66,7.7
+404,Metropolis,1927,2h 30m,12,98,8.2
+405,Wściekły byk,1980,2h 9m,16,90,8.1
+406,Blues Brothers,1980,2h 13m,12,60,7.9
+407,Dystrykt 9,2009,1h 52m,16,81,7.9
+408,Ujrzałem diabła,2010,2h 24m,16,67,7.8
+409,Zapach kobiety,1992,2h 36m,12,57,8.0
+410,Na rauszu,2020,1h 57m,16,79,7.7
+411,Pieskie popołudnie,1975,2h 5m,18,86,8.0
+412,Lepiej być nie może,1997,2h 19m,16,67,7.7
+413,Mój sąsiad Totoro,1988,1h 26m,12,87,8.1
+414,Nocny kowboj,1969,1h 53m,16,79,7.8
+415,Człowiek słoń,1980,2h 4m,12,78,8.2
+416,Akira,1988,2h 4m,16,68,8.0
+417,Captain Fantastic,2016,1h 58m,7,72,7.8
+418,Powrót do przyszłości II,1989,1h 48m,12,57,7.8
+419,Kształt twojego głosu,2016,2h 10m,0,78,8.2
+420,Trzynastu,2022,2h 27m,13,66,7.8
+421,Jak zostać królem,2010,1h 59m,12,88,8.0
+422,Na wschód od Edenu,1955,1h 58m,PG,72,7.8
+423,Życie Carlita,1993,2h 24m,16,66,7.9
+424,Dziecko Rosemary,1968,2h 17m,16,96,8.0
+425,Ran,1985,2h 40m,16,97,8.2
+426,Informator,1999,2h 37m,15,85,7.8
+427,Rozstanie,2011,2h 3m,15,95,8.3
+428,Okręt,1981,2h 29m,15,85,8.3
+429,Mój przyjaciel Hachiko,2009,1h 33m,7,,8.1
+430,Most na rzece Kwai,1957,2h 41m,16,88,8.1
+431,Lion. Droga do domu,2016,1h 58m,12,69,8.0
+432,Rodzice chrzestni z Tokio,2003,1h 32m,13,75,7.8
+433,Przed zachodem słońca,2004,1h 20m,15,91,8.1
+434,Historia małżeńska,2019,2h 17m,16,94,7.9
+435,Dzikie łowy,2016,1h 41m,12,81,7.8
+436,Wielka ucieczka,1963,2h 52m,b.o.,86,8.2
+437,Wciąż tu jestem,2024,2h 17m,PG-13,85,8.1
+438,Żądło,1973,2h 9m,12,83,8.2
+439,Mr. Nobody,2009,2h 21m,16,63,7.7
+440,Bulwar Zachodzącego Słońca,1950,1h 50m,16,94,8.4
+441,O północy w Paryżu,2011,1h 34m,12,81,7.6
+442,Brazil,1985,2h 12m,16,84,7.8
+443,Ben Hur,1959,3h 32m,16,90,8.1
+444,Północ - północny zachód,1959,2h 16m,16,98,8.2
+445,Apollo 13,1995,2h 20m,12,78,7.7
+446,Zaplątani,2010,1h 40m,b.o.,71,7.7
+447,Piękna i Bestia,1991,1h 24m,0,95,8.0
+448,Ścieżka strachu,1990,1h 55m,16,66,7.7
+449,Kochankowie z Księżyca. Moonrise Kingdom,2012,1h 34m,12,84,7.7
+450,Z dystansu,2011,1h 38m,16,52,7.7
+451,Deszczowa piosenka,1952,1h 43m,12,99,8.3
+452,Imperium Słońca,1987,2h 33m,12,62,7.7
+453,Zabić drozda,1962,2h 9m,7,88,8.2
+454,Dhurandhar: The Revenge,2026,3h 55m,TV-MA,,8.2
+455,Wszyscy ludzie prezydenta,1976,2h 18m,16,84,7.9
+456,W imię ojca,1993,2h 13m,12,84,8.1
+457,Ghost in the Shell,1995,1h 23m,18,76,7.9
+458,Drishyam 2,2022,2h 20m,,,8.2
+459,Aladyn,1992,1h 30m,7,86,8.0
+460,Dziesięcioro przykazań,1956,3h 40m,G,,7.9
+461,Sound of Metal,2019,2h,16,82,7.7
+462,Wyspa psów,2018,1h 41m,NC,82,7.8
+463,Fighter,2010,1h 56m,16,79,7.8
+464,Mississippi w ogniu,1988,2h 8m,16,65,7.8
+465,W upalną noc,1967,1h 50m,Approved,76,7.9
+466,"Pół żartem, pół serio",1959,2h 1m,12,98,8.2
+467,Fanny i Aleksander,1982,3h 8m,R,100,8.1
+468,Droga do zatracenia,2002,1h 57m,0,72,7.6
+469,LEGO® PRZYGODA,2014,1h 40m,7,83,7.7
+470,3:10 do Yumy,2007,2h 2m,16,76,7.6
+471,Siódma pieczęć,1957,1h 36m,12,88,8.1
+472,Rozmowa,1974,1h 53m,12,88,7.7
+473,Świadek oskarżenia,1957,1h 56m,b.o.,76,8.4
+474,Bękart,2023,2h 7m,R,77,7.7
+475,Mulan,1998,1h 27m,7,72,7.7
+476,Adaptacja,2002,1h 55m,16,83,7.6
+477,Kto wrobił królika Rogera?,1988,1h 44m,12,83,7.7
+478,Za kilka dolarów więcej,1965,2h 12m,16,74,8.2
+479,Blizny przeszłości,1996,2h 15m,R,85,8.0
+480,Okruchy dnia,1993,2h 14m,b.o.,86,7.8
+481,Toy Story 2,1999,1h 32m,7,88,7.9
+482,Serenity,2005,1h 59m,12,74,7.8
+483,Dangal,2016,2h 41m,7,,8.3
+484,Wielka Szóstka,2014,1h 42m,12,74,7.8
+485,Dogville,2003,2h 51m,16,61,8.0
+486,Chugyeokja,2008,2h 5m,16,64,7.7
+487,Imię róży,1986,2h 10m,16,54,7.7
+488,Trzeci człowiek,1949,1h 44m,12,97,8.1
+489,Święta góra,1973,1h 54m,18,76,7.7
+490,Halloween,1978,1h 31m,16,91,7.7
+491,Życie Pi,2012,2h 7m,12,79,7.9
+492,Clerks: Sprzedawcy,1994,1h 32m,16,70,7.7
+493,RRR,2022,3h 7m,TV-MA,83,7.8
+494,Poszukiwacze,1956,1h 59m,12,94,7.8
+495,"Millennium: Mężczyźni, którzy nienawidzą kobiet",2009,2h 32m,16,76,7.8
+496,Hotel Ruanda,2004,2h 1m,16,79,8.1
+497,Paddington 2,2017,1h 44m,7,88,7.8
+498,Przebudzenia,1990,2h 1m,12,74,7.8
+499,Niebo i piekło,1963,2h 23m,12,90,8.4
+500,Kubo i dwie struny,2016,1h 41m,12,84,7.7
+501,Proces Siódemki z Chicago,2020,2h 9m,16,76,7.7
+502,Sokół maltański,1941,1h 40m,12,97,7.9
+503,Ralph Demolka,2012,1h 41m,7,72,7.7
+504,Uwolnienie,1972,1h 49m,16,80,7.6
+505,Kapitan Phillips,2013,2h 14m,b.o.,82,7.8
+506,Piętno śmierci,1952,2h 23m,12,92,8.3
+507,Młody Frankenstein,1974,1h 46m,PG,83,8.0
+508,Płonące siodła,1974,1h 33m,12,73,7.6
+509,Paprika,2006,1h 30m,16,81,7.7
+510,W kręgu zła,1970,2h 20m,Not Rated,92,7.9
+511,Amatorzy sportu,1993,1h 41m,NC,55,7.8
+512,Annie Hall,1977,1h 33m,7,92,7.9
+513,"Przyczajony tygrys, ukryty smok",2000,2h,12,94,7.8
+514,Francuski łącznik,1971,1h 44m,12,94,7.6
+515,To właśnie Anglia,2006,1h 41m,16,86,7.7
+516,Więzy krwi,1993,3h,R,47,7.9
+517,Amores perros,2000,2h 34m,16,83,8.0
+518,Gwiazdy na ziemi,2007,2h 42m,7,,8.3
+519,Podwójne ubezpieczenie,1944,1h 47m,12,95,8.3
+520,Pozwól mi wejść,2008,1h 54m,15,82,7.8
+521,Dzień Szakala,1973,2h 23m,PG,80,7.8
+522,Grona gniewu,1940,2h 9m,Approved,96,8.1
+523,Zabójczy numer,2006,1h 50m,16,53,7.7
+524,Butch Cassidy i Sundance Kid,1969,1h 50m,12,66,8.0
+525,Na nabrzeżach,1954,1h 48m,18,91,8.1
+526,Monster,2023,2h 7m,PG-13,79,7.8
+527,Chłopiec w pasiastej piżamie,2008,1h 34m,12,55,7.7
+528,Chungking Express,1994,1h 42m,16,78,7.9
+529,Glengarry Glen Ross,1992,1h 40m,R,84,7.6
+530,Moja lewa stopa,1989,1h 43m,R,97,7.8
+531,Pola śmierci,1984,2h 21m,16,76,7.8
+532,Wszystko o Ewie,1950,2h 18m,12,98,8.2
+533,Wielkie piękno,2013,2h 21m,16,86,7.7
+534,Podniebna poczta Kiki,1989,1h 43m,7,85,7.8
+535,Planeta Małp,1968,1h 52m,0,79,8.0
+536,"Rób, co należy",1989,2h,12,93,7.9
+537,Solaris,1972,2h 47m,12,93,7.9
+538,Sekret wilczej gromady,2020,1h 43m,7,87,8.0
+539,Laputa - podniebny zamek,1986,2h 4m,7,78,8.0
+540,Gandhi,1982,3h 11m,PG,79,8.0
+541,Cena strachu,1977,2h 1m,PG,68,7.7
+542,"Człowiek, który zabił Liberty Valance'a",1962,2h 3m,Approved,94,8.1
+543,Spacer po linie,2005,2h 16m,12,72,7.8
+544,Noc myśliwego,1955,1h 32m,12,97,7.9
+545,Ponyo,2008,1h 41m,7,86,7.6
+546,Złodzieje rowerów,1948,1h 29m,Not Rated,,8.2
+547,Przed północą,2013,1h 49m,16,94,7.9
+548,Dzieci niebios,1997,1h 29m,PG,77,8.2
+549,Boyhood,2014,2h 45m,12,100,7.9
+550,Malcolm X,1992,3h 22m,12,73,7.7
+551,Bonnie i Clyde,1967,1h 51m,12,86,7.7
+552,Billy Elliot,2000,1h 50m,16,74,7.7
+553,M - jak morderca,1954,1h 45m,16,75,8.1
+554,Nausicaä z Doliny Wiatru,1984,1h 57m,(Banned),86,8.0
+555,Nasze najlepsze lata,2003,6h 14m,R,89,8.4
+556,Spartakus,1960,3h 4m,16,87,7.9
+557,Król komedii,1982,1h 49m,7,73,7.8
+558,Kabaret,1972,2h 4m,PG,80,7.8
+559,Kimi no suizô o tabetai,2018,1h 49m,Not Rated,,8.1
+560,Za garść dolarów,1964,1h 39m,16,65,7.9
+561,W ciemność. Star Trek,2013,2h 12m,12,72,7.7
+562,Smażone zielone pomidory,1991,2h 10m,PG-13,64,7.7
+563,Kung Fu Szał,2004,1h 39m,16,78,7.7
+564,Chwała,1989,2h 2m,16,78,7.8
+565,Parszywa dwunastka,1967,2h 30m,12,73,7.7
+566,Teoria wszystkiego,2014,2h 3m,12,71,7.7
+567,Żywot Briana,1979,1h 34m,13,77,8.0
+568,Wystarczy być,1979,2h 10m,12,83,7.9
+569,Pierwszy krok w kosmos,1983,3h 13m,12,91,7.8
+570,Mary i Max,2009,1h 32m,12,72,8.1
+571,Koneser,2013,2h 11m,16,49,7.7
+572,Artysta,2011,1h 40m,16,89,7.8
+573,Happiness,1998,2h 20m,NC-17,81,7.7
+574,Niebo nad Berlinem,1987,2h 8m,12,79,7.9
+575,Ed Wood,1994,2h 7m,16,71,7.8
+576,Oto Spinal Tap,1984,1h 22m,12,92,7.9
+577,Dosięgnąć kosmosu,1999,1h 48m,12,71,7.8
+578,Rio Bravo,1959,2h 21m,12,93,7.9
+579,Przełamując fale,1996,2h 33m,18,82,7.8
+580,Gangi z Wasseypur,2012,5h 21m,Not Rated,89,8.2
+581,Rebeka,1940,2h 10m,12,86,8.0
+582,Ip Man,2008,1h 46m,15,59,8.0
+583,Chłopaki z sąsiedztwa,1991,1h 52m,16,76,7.7
+584,Człowiek ringu,2005,2h 24m,12,69,8.0
+585,Prosta historia,1999,1h 52m,7,86,8.0
+586,Osiem i pół,1963,2h 18m,12,93,8.0
+587,Festen,1998,1h 41m,16,82,8.0
+588,Dyktator,1940,2h 5m,12,,8.4
+589,Sprawa Kramerów,1979,1h 45m,PG,77,7.8
+590,Roma,2018,2h 15m,16,96,7.6
+591,Jai Bhim,2021,2h 44m,TV-MA,,8.6
+592,Zapaśnik,2008,1h 49m,12,80,7.9
+593,Sekrety morza,2014,1h 33m,0,85,8.0
+594,Straight Outta Compton,2015,2h 27m,16,72,7.8
+595,Zabójstwo,1956,1h 24m,12,91,7.9
+596,Najdłuższy dzień,1962,2h 59m,16,75,7.7
+597,Papierowy księżyc,1973,1h 42m,12,77,8.1
+598,Sekrety i kłamstwa,1996,2h 21m,R,92,8.0
+599,Najlepsze lata naszego życia,1946,2h 50m,Approved,93,8.1
+600,Zrywa się wiatr,2013,2h 6m,PG-13,83,7.8
+601,Jak wytresować smoka 2,2014,1h 42m,7,77,7.8
+602,Ne Zha 2. W krainie potworów,2025,2h 24m,PG-13,68,7.9
+603,"I raz, i dwa",2000,2h 53m,Not Rated,94,8.1
+604,Tańcząc w ciemnościach,2000,2h 15m,16,63,7.9
+605,Oszukana,2008,2h 21m,16,63,7.7
+606,Anatomia morderstwa,1959,2h 41m,18,95,8.0
+607,Złodziejaszki,2018,2h 1m,12,93,7.9
+608,Doktor Żywago,1965,3h 17m,12,69,7.9
+609,Dzisiejsze czasy,1936,1h 27m,12,96,8.5
+610,Cud w celi nr 7,2019,2h 12m,15,,8.2
+611,Wyrok w Norymberdze,1961,2h 59m,12,60,8.3
+612,Rashomon,1950,1h 28m,16,98,8.1
+613,Człowiek z przeszłością,1947,1h 37m,12,85,7.9
+614,Rzymskie wakacje,1953,1h 58m,12,78,8.0
+615,Kolor purpury,1985,2h 34m,12,78,7.7
+616,Człowiek znikąd,2010,1h 59m,R,,7.7
+617,Ostatni seans filmowy,1971,1h 58m,16,93,8.0
+618,Samuraj,1967,1h 45m,GP,90,8.0
+619,Szarada,1963,1h 53m,NC,83,7.8
+620,Matka,2009,2h 9m,16,79,7.7
+621,Ostatni cesarz,1987,2h 43m,12,76,7.7
+622,Marzyciel,2004,1h 46m,12,67,7.6
+623,Kobieta pod presją,1974,2h 35m,R,88,8.0
+624,Bitwa o Algier,1966,2h 1m,Not Rated,96,8.1
+625,Skarb Sierra Madre,1948,2h 6m,Approved,98,8.2
+626,Nieznajomi z pociągu,1951,1h 41m,12,88,7.9
+627,Lilja 4-ever,2002,1h 49m,18,83,7.8
+628,Siedmiu wspaniałych,1960,2h 8m,12,74,7.7
+629,Światła wielkiego miasta,1931,1h 27m,G,99,8.5
+630,Zwykli ludzie,1980,2h 4m,R,86,7.7
+631,Nosferatu - symfonia grozy,1922,1h 35m,12,,7.8
+632,Hero,2002,1h 33m,12,85,7.9
+633,Cały ten zgiełk,1979,2h 3m,16,72,7.8
+634,My Fair Lady,1964,2h 50m,12,95,7.7
+635,Kto się boi Virginii Woolf?,1966,2h 11m,Approved,75,8.0
+636,Infernal Affairs: Piekielna gra,2002,1h 41m,16,75,8.0
+637,Ich noce,1934,1h 45m,12,87,8.1
+638,Dzieci triady,1992,2h 8m,R,86,7.7
+639,"Biegnij, Lola, biegnij",1998,1h 21m,15,79,7.6
+640,Kobieta z wydm,1964,2h 27m,12,,8.4
+641,Trzy kolory: Niebieski,1993,1h 38m,12,87,7.8
+642,Straż przyboczna,1961,1h 50m,12,93,8.2
+643,Harold i Maude,1971,1h 31m,12,62,7.8
+644,Pan Smith jedzie do Waszyngtonu,1939,2h 9m,12,73,8.1
+645,Młodzi przebojowi,2016,1h 46m,12,79,7.9
+646,Ratsasan,2018,2h 26m,,,8.3
+647,Persona,1966,1h 24m,12,86,8.0
+648,Tokijska opowieść,1953,2h 17m,Not Rated,100,8.1
+649,Rzeka Czerwona,1948,2h 13m,Approved,96,7.7
+650,Księżniczka Kaguya,2013,2h 17m,12,89,8.0
+651,Martwe zło 2,1987,1h 24m,16,72,7.6
+652,Niebiańskie dni,1978,1h 34m,12,94,7.7
+653,Dumni i wściekli,2014,1h 59m,12,79,7.8
+654,Prorok,2009,2h 35m,16,90,7.8
+655,Trzy kolory: Czerwony,1994,1h 39m,12,100,8.0
+656,Szept serca,1995,1h 51m,7,75,7.8
+657,Once,2006,1h 26m,12,90,7.8
+658,"Tam, gdzie rosną poziomki",1957,1h 32m,12,88,8.1
+659,Słodkie życie,1960,2h 54m,12,95,8.0
+660,Blisko,2022,1h 44m,PG-13,81,7.8
+661,Badlands,1973,1h 34m,PG,94,7.7
+662,Listy z Iwo Jimy,2006,2h 21m,R,89,7.8
+663,Lampart,1963,3h 6m,PG,100,7.9
+664,Noc żywych trupów,1968,1h 36m,16,89,7.8
+665,Ray,2004,2h 32m,16,73,7.7
+666,Lew w zimie,1968,2h 14m,PG,,7.8
+667,Ostatni król Szkocji,2006,2h 3m,R,74,7.6
+668,Świt żywych trupów,1978,2h 7m,Unrated,71,7.8
+669,Laura,1944,1h 28m,Approved,,7.9
+670,"Aguirre, gniew boży",1972,1h 35m,Not Rated,,7.7
+671,Dyliżans,1939,1h 36m,12,93,7.8
+672,Męczeństwo Joanny d'Arc,1928,1h 50m,Passed,98,8.1
+673,Filadelfijska opowieść,1940,1h 52m,Approved,96,7.8
+674,Nebraska,2013,1h 55m,R,86,7.7
+675,Tumbbad,2018,1h 48m,Not Rated,,8.2
+676,"4 miesiące, 3 tygodnie i 2 dni",2007,1h 53m,Not Rated,97,7.9
+677,Patton,1970,2h 52m,12,86,7.9
+678,Mój ojciec i mój syn,2005,1h 52m,Not Rated,,8.2
+679,Nieugięty Luke,1967,2h 7m,12,92,8.0
+680,Zbliżenie,1990,1h 38m,Not Rated,92,8.2
+681,Tampopo,1985,1h 54m,Not Rated,87,7.9
+682,"Earl i ja, i umierająca dziewczyna",2015,1h 45m,16,74,7.7
+683,96,2018,2h 38m,,,8.4
+684,Cena strachu,1953,2h 36m,Not Rated,85,8.1
+685,Dotyk zła,1958,1h 35m,12,99,7.9
+686,Beasts of No Nation,2015,2h 17m,16,79,7.7
+687,Motylek,1973,2h 31m,R,58,8.0
+688,Wielki sen,1946,1h 54m,12,86,7.9
+689,Powrót,2003,1h 50m,Not Rated,82,7.9
+690,Zawieście czerwone latarnie,1991,2h 5m,PG,84,8.1
+691,Sznur,1948,1h 20m,16,73,7.9
+692,Star Trek II: Gniew Khana,1982,1h 53m,12,68,7.7
+693,Osławiona,1946,1h 42m,Approved,100,7.9
+694,Cicha dziewczyna,2022,1h 35m,PG-13,89,7.7
+695,Fantazja,1940,2h 4m,G,96,7.7
+696,"Shin seiki Evangelion Gekijô-ban: Air/Magokoro wo, kimi ni",1997,1h 27m,16,,8.1
+697,Tramwaj zwany pożądaniem,1951,2h 2m,Approved,97,7.9
+698,Armia cieni,1969,2h 25m,12,99,8.1
+699,Zdarzenie w Ox-Bow,1943,1h 15m,Approved,,8.0
+700,"Żegnaj, moja konkubino",1993,2h 51m,R,84,8.1
+701,Czarna księga,2006,2h 25m,16,71,7.7
+702,Windą na szafot,1958,1h 31m,16,94,7.9
+703,Werdykt,1982,2h 9m,12,77,7.7
+704,Elitarni,2007,1h 55m,16,33,8.0
+705,Przeżyliśmy wojnę,1962,2h 6m,PG-13,94,7.9
+706,W samo południe,1952,1h 25m,PG,89,7.9
+707,Biała wstążka,2009,2h 24m,R,84,7.8
+708,Czterysta batów,1959,1h 39m,12,,8.0
+709,Żywiciel,2017,1h 34m,13,78,7.7
+710,Pościg za cieniem,1934,1h 31m,TV-PG,86,7.9
+711,Przechowalnia numer 12,2013,1h 36m,R,82,7.9
+712,Do-ga-ni,2011,2h 5m,Not Rated,,8.0
+713,Dzika banda,1969,2h 25m,12,98,7.9
+714,Szkarłatny pilot,1992,1h 34m,PG,83,7.7
+715,Cień wątpliwości,1943,1h 48m,12,94,7.7
+716,Hamlet,1996,4h 2m,PG-13,,7.7
+717,Na Zachodzie bez zmian,1930,2h 32m,12,91,8.1
+718,Smak wiśni,1997,1h 35m,12,80,7.7
+719,Co się zdarzyło Baby Jane?,1962,2h 14m,Approved,75,8.0
+720,Kes,1969,1h 51m,PG-13,,7.9
+721,Z,1969,2h 7m,M/PG,86,8.1
+722,Smak curry,2013,1h 44m,PG,76,7.8
+723,Pamiętnik ślimaka,2024,1h 34m,R,81,7.8
+724,Raid 2: Infiltracja,2014,2h 30m,18,71,7.9
+725,Ukryta forteca,1958,2h 19m,Not Rated,89,8.0
+726,Zwierciadło,1975,1h 47m,12,82,7.9
+727,Ściana,1982,1h 35m,R,47,8.0
+728,Baahubali: Początek,2015,2h 39m,Not Rated,,8.0
+729,Otwórz oczy,1997,1h 59m,12,,7.7
+730,"Wiosna, lato, jesień, zima... i wiosna",2003,1h 43m,16,85,8.0
+731,Generał,1926,1h 18m,All,,8.1
+732,Brzdąc,1921,1h 8m,All,,8.2
+733,Sny,1990,1h 59m,PG,,7.7
+734,Andhadhun,2018,2h 19m,12,,8.2
+735,Taksówkarz,2017,2h 17m,Not Rated,69,7.9
+736,Pustka,1950,1h 34m,Approved,,7.9
+737,Parasolki z Cherbourga,1964,1h 31m,7,86,7.8
+738,Good Bye Lenin!,2003,2h 1m,R,68,7.7
+739,Czerwone trzewiki,1948,2h 15m,Approved,,8.1
+740,Manhattan,1979,1h 36m,16,83,7.8
+741,Miłość,2012,2h 7m,16,95,7.9
+742,Dziewięć królowych,2000,1h 54m,15,80,7.9
+743,Harvey,1950,1h 44m,Approved,79,7.9
+744,Bannion,1953,1h 29m,Approved,,7.9
+745,Frankenstein,1931,1h 10m,Approved,91,7.7
+746,Millennium Actress,2001,1h 27m,PG,70,7.8
+747,Gorączka złota,1925,1h 35m,12,90,8.1
+748,1900: Człowiek legenda,1998,2h 49m,16,58,8.0
+749,Miasteczko South Park,1999,1h 21m,18,73,7.7
+750,Afrykańska królowa,1951,1h 45m,12,91,7.7
+751,Płatny morderca,1989,1h 51m,R,82,7.7
+752,Persepolis,2007,1h 36m,PG-13,90,8.0
+753,Dziewczyna Piętaszek,1940,1h 32m,Approved,94,7.8
+754,Wilcze dzieci,2012,1h 57m,PG,76,8.1
+755,Obrazy bez autora,2018,3h 9m,16,68,7.7
+756,Nikt nie wie,2004,2h 21m,PG-13,88,8.0
+757,Młody Sherlock Holmes,1924,45m,All,,8.1
+758,Słodki smak sukcesu,1957,1h 36m,12,100,8.0
+759,Zbrodnie i wykroczenia,1989,1h 44m,12,77,7.8
+760,Z zimną krwią,1967,2h 9m,R,89,7.9
+761,W stronę morza,2004,2h 6m,12,74,7.9
+762,Mama,2014,2h 19m,12,74,8.0
+763,Tron we krwi,1957,1h 50m,Not Rated,,8.0
+764,Jabłka Adama,2005,1h 34m,16,51,7.7
+765,Andriej Rublow,1966,3h 25m,12,,8.0
+766,Konformista,1970,1h 53m,R,100,7.9
+767,Frost/Nixon,2008,2h 2m,R,80,7.6
+768,Pożegnania,2008,2h 10m,PG-13,68,8.0
+769,Jûbê ninpûchô,1993,1h 34m,Not Rated,,7.8
+770,Motyl i skafander,2007,1h 52m,PG-13,92,8.0
+771,Żyje się tylko raz,2011,2h 35m,Not Rated,,8.2
+772,Cieszmy się życiem,1938,2h 6m,Approved,,7.8
+773,Jesienna sonata,1978,1h 39m,PG,,8.1
+774,Mieć i nie mieć,1944,1h 40m,Approved,90,7.8
+775,Czerwona linia,1964,1h 52m,15,75,8.0
+776,Biały żar,1949,1h 54m,Approved,89,8.1
+777,Inwazja porywaczy ciał,1956,1h 20m,Approved,92,7.7
+778,Starsza pani znika,1938,1h 36m,12,98,7.7
+779,Dworzec nadziei,1998,1h 50m,R,80,8.0
+780,Sobowtór,1980,3h,12,84,7.9
+781,Twój Vincent,2017,1h 34m,12,62,7.8
+782,Underground,1995,2h 50m,Not Rated,79,8.0
+783,PK,2014,2h 33m,Not Rated,,8.1
+784,Ofiarowanie,1986,2h 29m,16,85,7.8
+785,Zimowy sen,2014,3h 16m,Not Rated,88,8.0
+786,Nazywam się Cukinia,2016,1h 6m,PG-13,85,7.8
+787,As w potrzasku,1951,1h 51m,Approved,72,8.0
+788,Dobrze się kłamie w miłym towarzystwie,2016,1h 36m,12,,7.7
+789,Jujutsu Kaisen 0: The Movie,2021,1h 45m,13,71,7.8
+790,Mężczyzna imieniem Ove,2015,1h 56m,12,70,7.7
+791,W kręgu miłości,2012,1h 51m,Not Rated,70,7.7
+792,Droga do miasta,1955,2h 5m,0,,8.2
+793,Przylądek strachu,1962,1h 46m,Approved,76,7.7
+794,Prawdziwa historia,2005,2h 7m,12,68,7.7
+795,Playtime,1967,2h 35m,Not Rated,99,7.8
+796,La strada,1954,1h 48m,Not Rated,,8.0
+797,Jak ojciec i syn,2013,2h 1m,Not Rated,73,7.8
+798,Tylko instynkt,1994,1h 42m,R,77,7.9
+799,W kleszczach lęku,1961,1h 40m,Approved,88,7.7
+800,Przygody Robin Hooda,1938,1h 42m,PG,97,7.9
+801,Kotka na gorącym blaszanym dachu,1958,1h 48m,12,84,7.9
+802,Nostalgia,1983,2h 5m,12,78,7.9
+803,Pole minowe,2015,1h 40m,16,75,7.8
+804,Klient,2016,2h 4m,12,85,7.7
+805,Wszystko o mojej matce,1999,1h 41m,16,87,7.8
+806,Stalag 17,1953,2h,Approved,84,7.9
+807,Gabinet doktora Caligari,1920,1h 16m,12,,8.0
+808,K.G.F: Chapter 1,2018,2h 34m,Not Rated,,8.1
+809,K.G.F: Chapter 2,2022,2h 46m,Not Rated,,8.2
+810,"Zgadnij, kto przyjdzie na obiad",1967,1h 48m,12,63,7.8
+811,Czas Cyganów,1988,2h 22m,R,,8.1
+812,Porozmawiaj z nią,2002,1h 52m,16,86,7.9
+813,Pancernik Potiomkin,1925,1h 15m,Not Rated,97,7.9
+814,Doczekać zmroku,1967,1h 48m,Approved,81,7.7
+815,King Kong,1933,1h 40m,NC,92,7.9
+816,Brat Bajrangi,2015,2h 43m,Not Rated,,8.1
+817,Gasnący płomień,1944,1h 54m,Approved,78,7.8
+818,Asfaltowa dżungla,1950,1h 52m,16,85,7.8
+819,Sita Ramam,2022,2h 43m,,,8.5
+820,Demon Slayer: Kimetsu no Yaiba - The Movie: Mugen Train,2020,1h 57m,12,72,8.2
+821,Rififi,1955,1h 58m,Not Rated,97,8.1
+822,Sprawa życia i śmierci,1946,1h 44m,PG,,8.0
+823,"Jedz i pij, mężczyzno i kobieto",1994,2h 4m,Not Rated,80,7.8
+824,Dyskretny urok burżuazji,1972,1h 42m,PG,93,7.7
+825,Kantara: A Legend - Chapter 1,2025,2h 45m,Not Rated,,8.1
+826,Premam,2015,2h 36m,,,8.3
+827,Cleo od 5 do 7,1962,1h 30m,12,87,7.8
+828,W jego oczach,2014,1h 36m,12,71,7.9
+829,Kto sieje wiatr,1960,2h 8m,Approved,75,8.1
+830,Arszenik i stare koronki,1944,1h 58m,12,,7.9
+831,Anioł zagłady,1962,1h 35m,Not Rated,,7.9
+832,Bahubali: Finał,2017,2h 47m,12,,8.2
+833,Pewnego razu w Anatolii,2011,2h 37m,Not Rated,82,7.8
+834,Rocco i jego bracia,1960,2h 59m,Not Rated,84,8.2
+835,Pusty dom,2004,1h 28m,R,72,7.9
+836,Goście Wieczerzy Pańskiej,1963,1h 21m,TV-PG,,8.0
+837,Spotkanie,1945,1h 26m,Approved,92,8.0
+838,Dersu Uzała,1975,2h 22m,12,,8.1
+839,Pan od muzyki,2004,1h 37m,PG-13,56,7.9
+840,Stracony weekend,1945,1h 41m,Approved,,7.8
+841,Bilardzista,1961,2h 14m,12,90,7.9
+842,Być albo nie być,1942,1h 39m,Approved,86,8.1
+843,Krótki film o miłości,1988,1h 27m,16,,8.1
+844,Żyć własnym życiem,1962,1h 20m,Not Rated,,7.8
+845,Wschód słońca,1927,1h 34m,Passed,95,8.1
+846,Kacza zupa,1933,1h 9m,12,93,7.7
+847,Mój pan mąż,1936,1h 34m,All,82,7.9
+848,Kobieta-diabeł,1964,1h 43m,Not Rated,,7.8
+849,Dziecko wojny,1962,1h 35m,Not Rated,,8.0
+850,Dzienniki motocyklowe,2004,2h 6m,R,75,7.7
+851,Aida,2020,1h 41m,12,97,8.0
+852,Nae meorisokui jiwoogae,2004,1h 57m,PG-13,,8.1
+853,Listonosz,1994,1h 48m,PG,81,7.8
+854,Towarzysze broni,1937,1h 53m,Not Rated,,8.0
+855,7-beon-bang-ui seon-mul,2013,2h 7m,,,8.1
+856,Drapieżne maleństwo,1938,1h 42m,12,91,7.8
+857,Amarcord,1973,2h 3m,R,,7.8
+858,Bangalore Days,2014,2h 51m,Not Rated,,8.3
+859,"Do zobaczenia, chłopcy",1987,1h 44m,PG,88,8.0
+860,Co wiesz o Elly?,2009,1h 59m,TV-PG,87,7.9
+861,Zabójcy,1946,1h 43m,Approved,,7.7
+862,Trio z Belleville,2003,1h 20m,12,91,7.7
+863,"Dzień, w którym zatrzymała się Ziemia",1951,1h 32m,G,83,7.7
+864,Brat,1997,1h 36m,16,,7.7
+865,"Rzym, miasto otwarte",1945,1h 43m,TV-PG,,8.0
+866,Fitzcarraldo,1982,2h 38m,PG,,7.9
+867,Narzeczona Frankensteina,1935,1h 15m,Approved,95,7.7
+868,Strefa bezpieczeństwa,2000,1h 50m,Not Rated,58,7.7
+869,Key Largo,1948,1h 40m,Approved,74,7.7
+870,Kahaani,2012,2h 2m,Not Rated,,8.1
+871,Głową w mur,2004,2h 1m,R,78,7.8
+872,Laapataa Ladies,2023,2h 2m,TV-14,,8.3
+873,Haider,2014,2h 40m,Not Rated,,8.0
+874,Jak w zwierciadle,1961,1h 30m,Not Rated,84,7.9
+875,Mildred Pierce,1945,1h 51m,Approved,88,7.9
+876,Batman: Maska Batmana,1993,1h 16m,PG,65,7.8
+877,Szepty i krzyki,1972,1h 32m,R,,7.9
+878,Ucieczka skazańca,1956,1h 41m,Not Rated,,8.1
+879,Źródło,1960,1h 29m,Not Rated,,8.0
+880,Lagaan: Dawno temu w Indiach,2001,3h 44m,PG,84,8.1
+881,Nazywam się Khan,2010,2h 45m,PG-13,50,7.9
+882,English Vinglish,2012,2h 14m,Not Rated,,7.8
+883,Soorarai Pottru,2020,2h 33m,,,8.6
+884,"Hud, syn farmera",1963,1h 52m,Approved,62,7.8
+885,Mroczny przedmiot pożądania,1977,1h 43m,R,84,7.8
+886,Braterstwo broni,2004,2h 20m,16,64,8.0
+887,Szlachectwo zobowiązuje,1949,1h 46m,Approved,,8.0
+888,"Hiroszima, moja miłość",1959,1h 30m,12,,7.8
+889,Dziwolągi,1932,1h 4m,16,80,7.8
+890,Noce Cabirii,1957,1h 50m,Not Rated,,8.1
+891,Eksperyment,2001,2h,R,59,7.7
+892,Kowboj Bebop: Pukając do nieba bram,2001,1h 55m,12,62,7.8
+893,Vikram,2022,2h 55m,Not Rated,,8.3
+894,Mandarynki,2013,1h 27m,Not Rated,73,8.1
+895,Yeopgijeogin geunyeo,2001,2h 3m,Not Rated,,7.9
+896,Sanjuro - Samuraj znikąd,1962,1h 36m,Not Rated,83,8.0
+897,Widmo,1955,1h 57m,Not Rated,,8.1
+898,Dzika grusza,2018,3h 8m,,86,8.0
+899,Reguły gry,1939,1h 50m,All,99,7.9
+900,Podróże Sullivana,1941,1h 30m,Approved,89,7.9
+901,"Ja, Daniel Blake",2016,1h 40m,R,78,7.8
+902,W objęciach węża,2015,2h 5m,Not Rated,82,7.8
+903,Rangasthalam,2018,2h 50m,Not Rated,,8.1
+904,Wielkie nadzieje,1946,1h 58m,Approved,90,7.8
+905,Drishyam,2013,2h 40m,Not Rated,,8.4
+906,"Czarny kot, biały kot",1998,2h 7m,R,73,8.0
+907,Mahavatar Narsimha,2024,2h 10m,TV-14,,8.5
+908,Noc amerykańska,1973,1h 56m,PG,,8.0
+909,Brzydki,2013,2h 8m,Not Rated,,7.9
+910,Elitarni - Ostatnie starcie,2010,1h 55m,Not Rated,71,8.0
+911,Przygoda,1960,2h 23m,Not Rated,,7.7
+912,Miejsce pod słońcem,1951,2h 2m,Approved,76,7.7
+913,Black,2005,2h 2m,Not Rated,,8.1
+914,Mesjasz,1976,2h 57m,PG,,8.1
+915,Ballada o rozbójniku,1996,2h 8m,Not Rated,,8.1
+916,Na krawędzi nieba,2007,1h 56m,Not Rated,85,7.7
+917,Piękna i bestia,1946,1h 36m,Not Rated,92,7.9
+918,C.R.A.Z.Y.,2005,2h 9m,16,81,7.8
+919,Ayla. Córka wojny,2017,2h 5m,,,8.2
+920,Noc w operze,1935,1h 36m,Approved,,7.8
+921,Kantara,2022,2h 28m,,,8.1
+922,Umberto D.,1952,1h 29m,12,92,8.1
+923,Żona dla zuchwałych,1995,3h 9m,Not Rated,,8.0
+924,Evangelion 2.22: (Nie) możesz iść naprzód,2009,1h 48m,TV-14,46,7.9
+925,Zło,2003,1h 53m,Not Rated,61,7.7
+926,Masaan,2015,1h 49m,,,8.1
+927,Hi Nanna,2023,2h 35m,TV-14,,8.3
+928,Black Friday,2004,2h 23m,Not Rated,76,8.4
+929,Noc,1961,2h 2m,Not Rated,,7.9
+930,Udaan,2010,2h 14m,Not Rated,,8.1
+931,Jean de Florette,1986,2h,PG,75,8.1
+932,Anbe Sivam,2003,2h 40m,Not Rated,,8.6
+933,Paan Singh Tomar,2012,2h 15m,Not Rated,,8.2
+934,Rocketry: The Nambi Effect,2022,2h 37m,,,8.6
+935,Veer-Zaara,2004,3h 12m,Not Rated,67,7.8
+936,Vikram Vedha,2017,2h 27m,Not Rated,,8.2
+937,Strach zżerać duszę,1974,1h 33m,Not Rated,,8.0
+938,Pukając do nieba bram,1997,1h 27m,Not Rated,,7.8
+939,Wersy ulicy,2019,2h 34m,15,65,7.9
+940,Środa,2008,1h 44m,Not Rated,,8.1
+941,Jersey,2019,2h 37m,Not Rated,,8.5
+942,Talvar,2015,2h 12m,Not Rated,,8.1
+943,Rób swoje!,2001,3h 3m,Not Rated,,8.0
+944,Miasto bezprawia,1946,1h 37m,Approved,,7.7
+945,Nayakan,1987,2h 25m,Not Rated,,8.6
+946,Lucky Baskhar,2024,2h 28m,TV-PG,,8.0
+947,Manon ze źródeł,1986,1h 53m,PG,70,8.0
+948,Khosla Ka Ghosla!,2006,2h 15m,Not Rated,,8.2
+949,Opowieści księżycowe,1953,1h 36m,Not Rated,,8.1
+950,Sholay,1975,3h 24m,Not Rated,,8.1
+951,Viridiana,1961,1h 31m,Not Rated,,8.0
+952,Kolor szafranu,2006,2h 47m,Not Rated,,8.1
+953,Gdyby jutra nie było,2003,3h 6m,Not Rated,54,7.9
+954,Barfi!,2012,2h 31m,Not Rated,,8.1
+955,Manjummel Boys,2024,2h 15m,,,8.2
+956,Doktor Munnabhai,2003,2h 36m,Not Rated,,8.2
+957,Hindi Medium,2017,2h 12m,Not Rated,,7.9
+958,"Naprzód, Indie!",2007,2h 33m,Not Rated,68,8.1
+959,Ziemia niczyja,2001,1h 38m,16,84,7.9
+960,Kiedy ją spotkałem,2007,2h 18m,Not Rated,,7.9
+961,Bhaag Milkha Bhaag,2013,3h 6m,Not Rated,,8.2
+962,Special Chabbis,2013,2h 24m,Not Rated,,8.0
+963,Her Sey Çok Güzel Olacak,1998,1h 47m,,,8.1
+964,Samuraj Zmierzch,2002,2h 9m,,82,8.0
+965,Pink,2016,2h 16m,Not Rated,,8.0
+966,Shershaah,2021,2h 15m,TV-14,,8.2
+967,Sardar Udham,2021,2h 44m,TV-MA,,8.3
+968,G.O.R.A.,2004,2h 7m,,,8.0
+969,Kaithi,2019,2h 25m,,,8.4
+970,Uri: The Surgical Strike,2019,2h 18m,15,,8.2
+971,Kimetsu no Yaiba: Tsuzumi Yashiki Hen,2021,1h 27m,,,8.4
+972,Badhaai ho,2018,2h 4m,,,7.9
+973,Queen,2013,2h 26m,Not Rated,,8.1
+974,Dev.D,2009,2h 24m,Not Rated,,7.9
+975,Cyrk,1928,1h 12m,G,90,8.1
+976,Airlift,2016,2h 10m,Not Rated,,7.9
+977,Anand,1971,2h 2m,Not Rated,,8.1
+978,Lage Raho Munna Bhai,2006,2h 24m,Not Rated,,8.0
+979,Drishyam 2,2021,2h 32m,,,8.4
+980,Mój kraj,2004,3h 30m,Not Rated,,8.2
+981,Asuran,2019,2h 21m,,,8.4
+982,Pad Man,2018,2h 20m,PG-13,,7.8
+983,Jo Jeeta Wohi Sikandar,1992,2h 54m,Not Rated,,8.1
+984,Hababam Sinifi: Sinifta Kaldi,1975,1h 35m,,,8.3
+985,Anniyan,2005,3h 1m,Not Rated,,8.4
+986,Sirf Ek Bandaa Kaafi Hai,2023,2h 12m,,,8.0
+987,OMG: Oh My God!,2012,2h 5m,13,,8.1
+988,Andaz Apna Apna,1994,2h 40m,Not Rated,,8.0
+989,M.S. Dhoni: The Untold Story,2016,3h 4m,Not Rated,,8.0
+990,Baby,2015,2h 39m,Not Rated,,7.9
+991,Nefes,2009,2h 8m,,,8.0
+992,Article 15,2019,2h 10m,,,8.1
+993,Telemania,2001,1h 50m,,,8.0
+994,Chhichhore,2019,2h 23m,,,8.3
+995,Hera Pheri,2000,2h 36m,Not Rated,,8.2
+996,777 Charlie,2022,2h 44m,,,8.6
+997,Sarpatta parambarai,2021,2h 53m,,,8.4
+998,Lakshya,2004,3h 6m,7,,7.8
+999,Super 30,2019,2h 34m,Not Rated,,7.9
+1000,Poświęcenie,1999,2h 54m,Not Rated,,8.1
